@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: 'Luckiest Guy', cursive;
+  background-color: #FBC6D8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #FFF7E8;
+  padding: 40px;
+  border-radius: 25px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #EB64AF;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select {
+  border: none;
+  background-color: #FFF;
+  padding: 10px;
+  border-radius: 15px;
+  font-family: 'Luckiest Guy', cursive;
+  color: #7E7E7E;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+label {
+  color: #7E7E7E;
+  font-size: 12px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.data {
+  display: flex;
+  justify-content: space-between;
+}
+
+select {
+  width: 30%;
+}
+
+.genero {
+  display: flex;
+  justify-content: space-around;
+  color: #7E7E7E;
+}
+
+a {
+  text-decoration: none;
+  background-color: #EB64AF;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 12px;
+  width: 356px;
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+a:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,150 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFBEF;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+body {
+    margin: 0;
+    background-color: #fffbea;
+    color: #333;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* ---------- CABEÇALHO ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #fffbea;
+    padding: 15px 0;
+}
+
+header img {
+    width: 50%;
+}
+
+header input {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    width: 150px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #484848;
+    font-family: 'Luckiest Guy', cursive;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* TÍTULO */
+.titulo-produtos {
+  color: #FF6BB5;
+  font-size: 32px;
+  text-align: left;
+  margin: 40px 80px 20px;
+  font-family: 'Luckiest Guy', cursive; /* Nova fonte para “PRODUTOS” */
+  letter-spacing: 2px;
+}
+
+/* PRODUTOS */
+a {
+  text-decoration: none;
+  color: #333333;
+}
+
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-items: center;
+  padding: 0 80px 80px;
+}
+
+.produto {
+  text-align: center;
+}
+
+.produto img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.produto h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.produto p {
+  font-weight: bold;
+  color: #00463C;
+  margin: 0 0 10px;
+}
+
+.produto button {
+  border: 1px solid #00463C;
+  border-radius: 25px;
+  padding: 8px 20px;
+  background: none;
+  color: #00463C;
+  cursor: pointer;
+  transition: 0.3s; 
+}
+
+.produto button:hover {
+  background-color: #00463C;
+  color: #fff;
+}
+
+/* FOOTER */
+footer {
+    background-color: #FBC6D8;
+    padding: 30px 0;
+    color: #333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.logo-footer img {
+    width: 50%;
+}
+
+.logo-footer .nome {
+    font-family: 'Luckiest Guy', cursive;
+    color: white;
+    font-size: 18px;
+}
+
+footer a img {
+    width: 25px;
+    margin: 5px;
+}
+
+footer h3 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    margin-bottom: 10px;
+}
+
+.direitos {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+}

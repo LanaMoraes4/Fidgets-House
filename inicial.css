@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    background-color: #fffbea;
+    color: #333;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* ---------- CABEÇALHO ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #fffbea;
+    padding: 15px 0;
+}
+
+header img {
+    width: 50%;
+}
+
+header input {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    width: 150px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #484848;
+    font-family: 'Luckiest Guy', cursive;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* ---------- BANNER ---------- */
+.banner {
+    text-align: center;
+    padding: 20px;
+}
+
+.banner h1 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.banner img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+/* ---------- PRODUTOS ---------- */
+.produtos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    padding: 60px 0;
+}
+
+.produto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1100px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.produto.invertido {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.produto img {
+    width: 280px;
+    border-radius: 20px;
+}
+
+.texto h2 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.texto p {
+    font-family: 'Josefin Sans', sans-serif;
+    color: #7E7E7E;
+    line-height: 1.6;
+    font-size: 16px;
+    max-width: 450px;
+}
+
+/* ---------- RODAPÉ ---------- */
+footer {
+    background-color: #FBC6D8;
+    padding: 30px 0;
+    color: #333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.logo-footer img {
+    width: 50%;
+}
+
+.logo-footer .nome {
+    font-family: 'Luckiest Guy', cursive;
+    color: white;
+    font-size: 18px;
+}
+
+footer a img {
+    width: 25px;
+    margin: 5px;
+}
+
+footer h3 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    margin-bottom: 10px;
+}
+
+.direitos {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+}

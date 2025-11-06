@@ -1,0 +1,121 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FFF9EE;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cabeçalho */
+body {
+    margin: 0;
+    background-color: #fffbea;
+    color: #333;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* ---------- CABEÇALHO ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #fffbea;
+    padding: 15px 0;
+}
+
+header img {
+    width: 50%;
+}
+
+header input {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    width: 150px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #484848;
+    font-family: 'Luckiest Guy', cursive;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* Conteúdo principal */
+.sobre {
+  padding: 40px 80px;
+  text-align: left;
+}
+
+.sobre h1 {
+  font-family: 'Luckiest Guy', cursive;
+  color: #E84899;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.sobre .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.sobre img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.sobre p {
+  color: #333;
+  line-height: 1.6;
+  font-size: 15px;
+  max-width: 550px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #FBC6D8;
+    padding: 30px 0;
+    color: #333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.logo-footer img {
+    width: 50%;
+}
+
+.logo-footer .nome {
+    font-family: 'Luckiest Guy', cursive;
+    color: white;
+    font-size: 18px;
+}
+
+footer a img {
+    width: 25px;
+    margin: 5px;
+}
+
+footer h3 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    margin-bottom: 10px;
+}
+
+.direitos {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+}

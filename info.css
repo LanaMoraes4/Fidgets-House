@@ -1,0 +1,209 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFBEF;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #fffbea;
+    padding: 15px 0;
+}
+
+header img {
+    width: 50%;
+}
+
+header input {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    width: 150px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #484848;
+    font-family: 'Luckiest Guy', cursive;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* SEÇÃO PRODUTO */
+.produto-detalhe {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 60px 100px;
+}
+
+.imagem-produto img {
+  width: 450px;
+  height: 450px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.info-produto h1 {
+  font-family: 'Luckiest Guy', cursive;
+  color: #FF6BB5;
+  font-size: 28px;
+}
+
+.info-produto .preco {
+  font-size: 22px;
+  color: #00463C;
+  font-weight: bold;
+}
+
+.quantidade {
+  margin: 20px 0;
+}
+
+.quantidade input {
+  width: 50px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.btn-carrinho {
+  display: block;
+  border: 1px solid #00463C;
+  background: none;
+  color: #00463C;
+  border-radius: 25px;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+.btn-carrinho:hover {
+  background-color: #00463C;
+  color: #fff;
+}
+
+.btn-comprar {
+  background-color: #FF6BB5;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-comprar:hover {
+  background-color: #ff4b9c;
+}
+
+/* DETALHES DO PRODUTO */
+.detalhes {
+  padding: 40px 100px 100px;
+}
+
+.detalhes h2 {
+  font-family: 'Luckiest Guy', cursive;
+  color: #FF6BB5;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.detalhes h3 {
+  color: #00463C;
+  margin-top: 20px;
+}
+
+.tabela-detalhes {
+  display: flex;
+  gap: 80px;
+  margin-top: 10px;
+}
+
+.tabela-detalhes div {
+  text-align: center;
+}
+
+.tabela-detalhes p {
+  color: #00463C;
+  margin-bottom: 5px;
+}
+
+.tabela-detalhes span {
+  font-weight: bold;
+}
+
+.idade {
+  display: inline-block;
+  background-color: #FFB8E3;
+  border-radius: 50%;
+  padding: 10px 15px;
+  color: #E60000;
+  font-weight: bold;
+}
+
+.descricao {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.aviso {
+  color: #E60000;
+  font-size: 14px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #FBC6D8;
+    padding: 30px 0;
+    color: #333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.logo-footer img {
+    width: 50%;
+}
+
+.logo-footer .nome {
+    font-family: 'Luckiest Guy', cursive;
+    color: white;
+    font-size: 18px;
+}
+
+footer a img {
+    width: 25px;
+    margin: 5px;
+}
+
+footer h3 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #EB64AF;
+    margin-bottom: 10px;
+}
+
+.direitos {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+}
